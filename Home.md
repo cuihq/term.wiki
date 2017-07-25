@@ -5,7 +5,7 @@ Term is a toolkit of Terminal. Rich support for color, mouse, and lightweight co
 ***
 
 * [Bell](https://github.com/cuihq/term/wiki/Bell)
-* Cursor
+* [Cursor](https://github.com/cuihq/term/wiki/Cursor)
 * Style
 * Color
 * Font
